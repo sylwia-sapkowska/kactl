@@ -11,6 +11,8 @@
  * values are stored in the edges, as opposed to the nodes. All values
  * initialized to the segtree default. Root must be 0.
  * For sum queries, use + and res = 0 in queryPath, and make Node a sum tree.
+ * All segtree intervals are half-open [l, r) (op, add, query, querySubtree);
+ * for a closed-interval segtree pass r - 1.
  * Usage: HLD<false> hld(adj); hld.modifyPath(u, v, x);
  *  hld.queryPath(u, v); hld.querySubtree(v);
  * Time: O((\log N)^2)
@@ -44,6 +46,7 @@ template <bool VALS_EDGES> struct HLD {
 			dfsHld(u);
 		}
 	}
+	// op(l, r) is called on half-open [l, r)
 	template <class B> void process(int u, int v, B op) {
 		for (;; v = par[rt[v]]) {
 			if (pos[u] > pos[v]) swap(u, v);
