@@ -10,6 +10,9 @@
  * Takes as input the full adjacency list. VALS\_EDGES being true means that
  * values are stored in the edges, as opposed to the nodes. All values
  * initialized to the segtree default. Root must be 0.
+ * For sum queries, use + and res = 0 in queryPath, and make Node a sum tree.
+ * Usage: HLD<false> hld(adj); hld.modifyPath(u, v, x);
+ *  hld.queryPath(u, v); hld.querySubtree(v);
  * Time: O((\log N)^2)
  * Status: stress-tested against old HLD
  */

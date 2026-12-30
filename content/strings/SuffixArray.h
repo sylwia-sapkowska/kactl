@@ -12,6 +12,7 @@
  * neighbouring strings in the suffix array:
  * \texttt{lcp[i] = lcp(sa[i], sa[i-1])}, \texttt{lcp[0] = 0}.
  * The input string must not contain any nul chars.
+ * (banana -> \texttt{sa = \{6,5,3,1,0,4,2\}}, \texttt{lcp = \{0,0,1,3,0,0,2\}})
  * Time: O(n \log n)
  * Status: stress-tested
  */

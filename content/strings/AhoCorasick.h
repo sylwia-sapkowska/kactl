@@ -9,6 +9,7 @@
  * findAll($-$, word) finds all words (up to $N \sqrt N$ many if no duplicate patterns)
  * that start at each position (shortest first).
  * Duplicate patterns are allowed; empty patterns are not.
+ * Set \texttt{alpha} and \texttt{first} to match the alphabet (e.g. \texttt{first = 'a'} for lowercase).
  * To find the longest words that start at each position, reverse all input.
  * For large alphabets, split each symbol into chunks, with sentinel bits for symbol boundaries.
  * Time: construction takes $O(26N)$, where $N =$ sum of length of patterns.

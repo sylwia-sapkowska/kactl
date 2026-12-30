@@ -5,6 +5,9 @@
  * Description: A short self-balancing tree. It acts as a
  *  sequential container with log-time splits/joins, and
  *  is easy to augment with additional data.
+ * Usage: Node* t = 0; t = ins(t, new Node(x), pos); // insert x at index pos
+ *  auto [l, r] = split(t, k); // first k elements, rest
+ *  t = merge(l, r); each(t, [\&](int v) {...}); // in-order traversal
  * Time: $O(\log N)$
  * Status: stress-tested
  */
